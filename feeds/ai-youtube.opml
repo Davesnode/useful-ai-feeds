@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Useful AI Feeds - AI - YouTube</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/useful-ai-feeds</docs>
+  </head>
+  <body>
+    <outline type="rss" text="Cole Medin" title="Cole Medin" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMwVTLZIRRUyyVrkjDpn4pA" htmlUrl="https://www.youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA" description="Local AI, agents, MCP, n8n, with runnable code." />
+    <outline type="rss" text="Nick Saraev" title="Nick Saraev" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA" htmlUrl="https://www.youtube.com/channel/UCbo-KbSjJDG6JWQ_MTZ_rNA" description="AI automation and n8n." />
+    <outline type="rss" text="The AI Advantage" title="The AI Advantage" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ" htmlUrl="https://www.youtube.com/channel/UCHhYXsLBEVVnbvsq57n1MTQ" description="Practical AI tool walkthroughs." />
+    <outline type="rss" text="How I AI" title="How I AI" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCRYY7IEbkHLH_ScJCu9eWDQ" htmlUrl="https://www.youtube.com/channel/UCRYY7IEbkHLH_ScJCu9eWDQ" description="How people use AI in real workflows." />
+    <outline type="rss" text="Matt Wolfe" title="Matt Wolfe" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g" htmlUrl="https://www.youtube.com/channel/UChpleBmo18P08aKCIgti38g" description="Weekly AI tools roundup." />
+    <outline type="rss" text="Andrej Karpathy" title="Andrej Karpathy" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ" htmlUrl="https://www.youtube.com/channel/UCXUPKJO5MZQN11PqgIvyuvQ" description="Rare, in-depth LLM explainers." />
+  </body>
+</opml>

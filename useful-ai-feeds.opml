@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Useful AI Feeds (all)</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/useful-ai-feeds</docs>
+  </head>
+  <body>
+    <outline text="AI - Official &amp; Tools" title="AI - Official &amp; Tools">
+      <outline type="rss" text="Google AI Blog" title="Google AI Blog" xmlUrl="https://blog.google/innovation-and-ai/technology/ai/rss/" htmlUrl="https://blog.google/innovation-and-ai/technology/ai/" description="Gemini and Google AI product launches." />
+      <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news/" description="Model and product launches. High volume (many customer stories)." />
+      <outline type="rss" text="Anthropic News" title="Anthropic News" xmlUrl="https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/anthropic-news.xml" htmlUrl="https://www.anthropic.com/news" description="Model launches and company news. Generated feed (no official RSS)." />
+      <outline type="rss" text="Claude Blog" title="Claude Blog" xmlUrl="https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/claude-news.xml" htmlUrl="https://claude.com/blog" description="Practical Claude features, agents and guides. Generated feed." />
+      <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" description="Open models, local inference, agent tutorials." />
+      <outline type="rss" text="Ollama Blog" title="Ollama Blog" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_ollama.xml" htmlUrl="https://ollama.com/blog" description="Running models locally. Generated feed." />
+      <outline type="rss" text="Google Developers Blog - AI" title="Google Developers Blog - AI" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_google_ai.xml" htmlUrl="https://developers.googleblog.com/" description="Building agents and apps on Google AI. Generated feed." />
+      <outline type="rss" text="Docker Blog" title="Docker Blog" xmlUrl="https://www.docker.com/blog/feed/" htmlUrl="https://www.docker.com/blog/" description="Docker Model Runner, MCP Toolkit, AI sandboxes (not all posts are AI)." />
+      <outline type="rss" text="n8n Blog" title="n8n Blog" xmlUrl="https://blog.n8n.io/rss/" htmlUrl="https://blog.n8n.io/" description="AI workflows and agents in production with n8n." />
+    </outline>
+    <outline text="AI - Newsletters &amp; Writers" title="AI - Newsletters &amp; Writers">
+      <outline type="rss" text="Simon Willison (posts only)" title="Simon Willison (posts only)" xmlUrl="https://simonwillison.net/atom/entries/" htmlUrl="https://simonwillison.net/" description="Hands-on LLM experiments. Full posts only (~2/week), not the link blog." />
+      <outline type="rss" text="Latent Space: Articles" title="Latent Space: Articles" xmlUrl="https://latent.space/feeds/articles.xml" htmlUrl="https://latent.space/" description="AI engineering essays and interviews." />
+      <outline type="rss" text="One Useful Thing (Ethan Mollick)" title="One Useful Thing (Ethan Mollick)" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org/" description="Using AI at work. About monthly." />
+      <outline type="rss" text="Ben's Bites" title="Ben's Bites" xmlUrl="https://bensbites.com/feed" htmlUrl="https://bensbites.com/" description="Building with AI tools, plus quick AI news." />
+      <outline type="rss" text="Last Week in AI" title="Last Week in AI" xmlUrl="https://lastweekin.ai/feed" htmlUrl="https://lastweekin.ai/" description="Weekly roundup, full text." />
+      <outline type="rss" text="Import AI (Jack Clark)" title="Import AI (Jack Clark)" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com/" description="Weekly research and policy digest." />
+      <outline type="rss" text="TLDR AI" title="TLDR AI" xmlUrl="https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/tldr-ai.xml" htmlUrl="https://tldr.tech/ai" description="Daily digest of new models and tools. Generated feed." />
+      <outline type="rss" text="The Rundown AI" title="The Rundown AI" xmlUrl="https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml" htmlUrl="https://www.therundown.ai/" description="Daily AI news with how to apply it." />
+    </outline>
+    <outline text="AI - Releases &amp; Community" title="AI - Releases &amp; Community">
+      <outline type="rss" text="openclaw releases" title="openclaw releases" xmlUrl="https://github.com/openclaw/openclaw/releases.atom" htmlUrl="https://github.com/openclaw/openclaw/releases" description="Releases only (not commits)." />
+      <outline type="rss" text="MCP specification releases" title="MCP specification releases" xmlUrl="https://github.com/modelcontextprotocol/specification/releases.atom" htmlUrl="https://github.com/modelcontextprotocol/specification/releases" description="Model Context Protocol spec versions." />
+      <outline type="rss" text="r/LocalLLaMA - top of the week" title="r/LocalLLaMA - top of the week" xmlUrl="https://www.reddit.com/r/LocalLLaMA/top/.rss?t=week" htmlUrl="https://www.reddit.com/r/LocalLLaMA/" description="Weekly best of the local-LLM community." />
+    </outline>
+    <outline text="AI - YouTube" title="AI - YouTube">
+      <outline type="rss" text="Cole Medin" title="Cole Medin" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMwVTLZIRRUyyVrkjDpn4pA" htmlUrl="https://www.youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA" description="Local AI, agents, MCP, n8n, with runnable code." />
+      <outline type="rss" text="Nick Saraev" title="Nick Saraev" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA" htmlUrl="https://www.youtube.com/channel/UCbo-KbSjJDG6JWQ_MTZ_rNA" description="AI automation and n8n." />
+      <outline type="rss" text="The AI Advantage" title="The AI Advantage" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ" htmlUrl="https://www.youtube.com/channel/UCHhYXsLBEVVnbvsq57n1MTQ" description="Practical AI tool walkthroughs." />
+      <outline type="rss" text="How I AI" title="How I AI" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCRYY7IEbkHLH_ScJCu9eWDQ" htmlUrl="https://www.youtube.com/channel/UCRYY7IEbkHLH_ScJCu9eWDQ" description="How people use AI in real workflows." />
+      <outline type="rss" text="Matt Wolfe" title="Matt Wolfe" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g" htmlUrl="https://www.youtube.com/channel/UChpleBmo18P08aKCIgti38g" description="Weekly AI tools roundup." />
+      <outline type="rss" text="Andrej Karpathy" title="Andrej Karpathy" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ" htmlUrl="https://www.youtube.com/channel/UCXUPKJO5MZQN11PqgIvyuvQ" description="Rare, in-depth LLM explainers." />
+    </outline>
+  </body>
+</opml>
