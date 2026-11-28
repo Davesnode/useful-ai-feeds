@@ -88,6 +88,6 @@ Practical AI channels. Feeds carry title and description only.
 
 ## Notes
 
-- *Generated feed* means the publisher has no RSS of its own; the feed comes from [alan-turing-institute/ai-rss-feeds](https://github.com/alan-turing-institute/ai-rss-feeds) or [Olshansk/rss-feeds](https://github.com/Olshansk/rss-feeds).
+- *Generated feed* means the publisher has no RSS of its own; the feed comes from [alan-turing-institute/ai-rss-feeds](https://github.com/alan-turing-institute/ai-rss-feeds) or [Olshansk/rss-feeds](https://github.com/Olshansk/rss-feeds). These are loaded through the jsDelivr CDN, because GitHub serves raw files as plain text, which some RSS readers (including FreshRSS) reject.
 - YouTube feeds only include the video title and description, not the content.
 - Suggestions welcome: open an issue with the feed URL and why it belongs.
