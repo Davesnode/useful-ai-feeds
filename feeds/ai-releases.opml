@@ -8,6 +8,5 @@
   <body>
     <outline type="rss" text="openclaw releases" title="openclaw releases" xmlUrl="https://github.com/openclaw/openclaw/releases.atom" htmlUrl="https://github.com/openclaw/openclaw/releases" description="Releases only (not commits)." />
     <outline type="rss" text="MCP specification releases" title="MCP specification releases" xmlUrl="https://github.com/modelcontextprotocol/specification/releases.atom" htmlUrl="https://github.com/modelcontextprotocol/specification/releases" description="Model Context Protocol spec versions." />
-    <outline type="rss" text="r/LocalLLaMA - top of the week" title="r/LocalLLaMA - top of the week" xmlUrl="https://www.reddit.com/r/LocalLLaMA/top/.rss?t=week" htmlUrl="https://www.reddit.com/r/LocalLLaMA/" description="Weekly best of the local-LLM community." />
   </body>
 </opml>

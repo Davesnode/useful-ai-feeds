@@ -4,7 +4,7 @@ A curated RSS/OPML list for keeping up with **AI you can actually use**: new mod
 
 It deliberately leaves out research-paper firehoses (arXiv), general tech news, price/hype coverage, and anything paywalled.
 
-**Last checked:** 2026-11-28. Every non-YouTube feed was confirmed to have posted recently.
+**Last checked:** 2026-11-28. Every non-YouTube feed was confirmed to have posted recently. 25 feeds.
 
 ## New to AI? Start here
 
@@ -65,13 +65,12 @@ Independent writers and digests focused on using AI.
 
 ## AI - Releases & Community
 
-Low-volume release feeds and community highlights.
+Low-volume release feeds.
 
 | Feed | What you get |
 |---|---|
 | [openclaw releases](https://github.com/openclaw/openclaw/releases) | Releases only (not commits). |
 | [MCP specification releases](https://github.com/modelcontextprotocol/specification/releases) | Model Context Protocol spec versions. |
-| [r/LocalLLaMA - top of the week](https://www.reddit.com/r/LocalLLaMA/) | Weekly best of the local-LLM community. |
 
 ## AI - YouTube
 

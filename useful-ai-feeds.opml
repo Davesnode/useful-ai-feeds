@@ -30,7 +30,6 @@
     <outline text="AI - Releases &amp; Community" title="AI - Releases &amp; Community">
       <outline type="rss" text="openclaw releases" title="openclaw releases" xmlUrl="https://github.com/openclaw/openclaw/releases.atom" htmlUrl="https://github.com/openclaw/openclaw/releases" description="Releases only (not commits)." />
       <outline type="rss" text="MCP specification releases" title="MCP specification releases" xmlUrl="https://github.com/modelcontextprotocol/specification/releases.atom" htmlUrl="https://github.com/modelcontextprotocol/specification/releases" description="Model Context Protocol spec versions." />
-      <outline type="rss" text="r/LocalLLaMA - top of the week" title="r/LocalLLaMA - top of the week" xmlUrl="https://www.reddit.com/r/LocalLLaMA/top/.rss?t=week" htmlUrl="https://www.reddit.com/r/LocalLLaMA/" description="Weekly best of the local-LLM community." />
     </outline>
     <outline text="AI - YouTube" title="AI - YouTube">
       <outline type="rss" text="Cole Medin" title="Cole Medin" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMwVTLZIRRUyyVrkjDpn4pA" htmlUrl="https://www.youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA" description="Local AI, agents, MCP, n8n, with runnable code." />
