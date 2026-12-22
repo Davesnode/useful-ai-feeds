@@ -6,7 +6,6 @@
     <docs>https://github.com/Davesnode/useful-ai-feeds</docs>
   </head>
   <body>
-    <outline type="rss" text="openclaw releases" title="openclaw releases" xmlUrl="https://github.com/openclaw/openclaw/releases.atom" htmlUrl="https://github.com/openclaw/openclaw/releases" description="Releases only (not commits)." />
     <outline type="rss" text="MCP specification releases" title="MCP specification releases" xmlUrl="https://github.com/modelcontextprotocol/specification/releases.atom" htmlUrl="https://github.com/modelcontextprotocol/specification/releases" description="Model Context Protocol spec versions." />
   </body>
 </opml>

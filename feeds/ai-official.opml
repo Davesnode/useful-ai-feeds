@@ -13,7 +13,7 @@
     <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" description="Open models, local inference, agent tutorials." />
     <outline type="rss" text="Ollama Blog" title="Ollama Blog" xmlUrl="https://cdn.jsdelivr.net/gh/Olshansk/rss-feeds@main/feeds/feed_ollama.xml" htmlUrl="https://ollama.com/blog" description="Running models locally. Generated feed." />
     <outline type="rss" text="Google Developers Blog - AI" title="Google Developers Blog - AI" xmlUrl="https://cdn.jsdelivr.net/gh/Olshansk/rss-feeds@main/feeds/feed_google_ai.xml" htmlUrl="https://developers.googleblog.com/" description="Building agents and apps on Google AI. Generated feed." />
-    <outline type="rss" text="Docker Blog" title="Docker Blog" xmlUrl="https://www.docker.com/blog/feed/" htmlUrl="https://www.docker.com/blog/" description="Docker Model Runner, MCP Toolkit, AI sandboxes (not all posts are AI)." />
+    <outline type="rss" text="Docker Blog" title="Docker Blog" xmlUrl="https://www.docker.com/feed/" htmlUrl="https://www.docker.com/blog/" description="Docker Model Runner, MCP Toolkit, AI sandboxes (not all posts are AI)." />
     <outline type="rss" text="n8n Blog" title="n8n Blog" xmlUrl="https://blog.n8n.io/rss/" htmlUrl="https://blog.n8n.io/" description="AI workflows and agents in production with n8n." />
   </body>
 </opml>

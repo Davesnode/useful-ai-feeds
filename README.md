@@ -4,7 +4,7 @@ A curated RSS/OPML list for keeping up with **AI you can actually use**: new mod
 
 It deliberately leaves out research-paper firehoses (arXiv), general tech news, price/hype coverage, and anything paywalled.
 
-**Last checked:** 2026-11-28. Every non-YouTube feed was confirmed to have posted recently. 25 feeds.
+**Last checked:** 2026-11-28. Every non-YouTube feed was confirmed to have posted recently. 24 feeds.
 
 ## New to AI? Start here
 
@@ -69,7 +69,6 @@ Low-volume release feeds.
 
 | Feed | What you get |
 |---|---|
-| [openclaw releases](https://github.com/openclaw/openclaw/releases) | Releases only (not commits). |
 | [MCP specification releases](https://github.com/modelcontextprotocol/specification/releases) | Model Context Protocol spec versions. |
 
 ## AI - YouTube
