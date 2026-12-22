@@ -69,7 +69,7 @@ Low-volume release feeds.
 
 | Feed | What you get |
 |---|---|
-| [MCP specification releases](https://github.com/modelcontextprotocol/specification/releases) | Model Context Protocol spec versions. |
+| [MCP specification releases](https://github.com/modelcontextprotocol/modelcontextprotocol/releases) | Model Context Protocol spec versions. |
 
 ## AI - YouTube
 
